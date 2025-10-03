@@ -1,0 +1,28 @@
+/* div>p:nth-child(2){
+    background-color: purple;
+} */
+
+/* img{
+    display: none;
+    width: 400px;
+    height: 400px;
+}
+#check:checked+img{
+    display: inline-block;
+} */
+
+.nav-container{
+    border: 2px solid black;
+    padding: 5px;
+    width: fit-content;
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+    background-color: purple;
+}
+.item-1{
+    border: 1px solid;
+    padding: 5px;
+    background-color: brown;
+    
+}
